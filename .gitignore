@@ -1,0 +1,22 @@
+# Dependencies and build output
+node_modules/
+.space-build/
+.space-build-cloudflare/
+.space-build-cvm/
+client/dist/
+server/dist/
+.tsbuildinfo*
+
+# Runtime data — never commit party data, tokens, or uploads
+app.db
+app.db-shm
+app.db-wal
+blobs/
+audits/
+.harness/
+
+# Local environment
+.env
+.env.*
+*.log
+.DS_Store

@@ -1,0 +1,8 @@
+{
+  "description": "A friends playlist and song guessing party game with session codes and Spotify playlist sharing.",
+  "entry": "client/dist/index.html",
+  "name": "Playlist Party",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "playlist-party"
+}
